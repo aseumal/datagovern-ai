@@ -1,0 +1,11 @@
+customer_id,full_name,email,signup_date,phone,region
+CUST-1001,Ana Reyes,ana.reyes@example.com,2024-01-15,09171234567,NCR
+CUST-1002,Ben Cruz,ben.cruz@example.com,2024-02-03,09181234568,Region IV-A
+CUST-1003,Carla Santos,carla.santos[at]example.com,2024-02-30,09191234569,Region III
+CUST-1004,,dana.lim@example.com,2024-03-10,,NCR
+CUST-1005,Eli Torres,eli.torres@example.com,not-a-date,09201234570,Region VII
+CUST-1002,Ben Cruz,ben.cruz@example.com,2024-02-03,09181234568,Region IV-A
+CUST-1006,Faye Ong,faye.ong@example.com,2024-04-22,09211234571,NCR
+CUST-1007,Gio Ramos,,2024-05-01,09221234572,Region VI
+CUST-1008,Hana Cruz,hana.cruz@example.com,2024-05-18,09231234573,Region XI
+CUST-1009,Ivan Bautista,ivan.bautista@example.com,2024-06-09,,NCR

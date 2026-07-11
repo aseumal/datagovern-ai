@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Zilla Slab", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-paper: #F7F4EC;
+  --color-paper-raised: #FDFCF8;
+  --color-ink: #10233D;
+  --color-ink-soft: #1B3A5C;
+  --color-rule: #C9C0AE;
+  --color-slate: #5B6472;
+  --color-ochre: #B8863B;
+  --color-ochre-soft: #F1E3C8;
+  --color-oxblood: #7A2E2A;
+  --color-oxblood-soft: #F3DFDC;
+  --color-moss: #3F6B4F;
+  --color-moss-soft: #DCE9E0;
+}
+
+body {
+  background-color: var(--color-paper);
+  font-family: var(--font-body);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Hairline ledger-style rule, used to separate document sections */
+.ledger-rule {
+  border-top: 1px solid var(--color-rule);
+}
+
+/* Stamp-style badge, used for the dataset case ID and status chips */
+.stamp {
+  border: 1.5px dashed var(--color-ink-soft);
+  border-radius: 4px;
+  transform: rotate(-1.5deg);
+}

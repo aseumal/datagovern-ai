@@ -1,0 +1,20 @@
+[
+  {
+    "policy_id": "DG-001",
+    "policy_name": "Data Minimization Policy",
+    "rule_text": "Datasets must not retain fields that are not necessary for the stated business purpose. Flag any column whose presence does not serve a clear operational need, especially free-text or highly granular identifiers collected 'just in case'.",
+    "severity": "Medium"
+  },
+  {
+    "policy_id": "DG-002",
+    "policy_name": "PII Protection Policy",
+    "rule_text": "Any field that could identify an individual either directly or by combination with other fields must be masked or access-controlled unless explicitly designated public.",
+    "severity": "High"
+  },
+  {
+    "policy_id": "DG-003",
+    "policy_name": "Restricted Data Handling Policy",
+    "rule_text": "Columns classified as Restricted sensitivity (national IDs, financial account numbers, health data, or similar) must never be stored or transmitted without documented access controls and encryption at rest.",
+    "severity": "High"
+  }
+]

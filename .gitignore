@@ -1,0 +1,7 @@
+# Editor / OS
+.DS_Store
+
+# Env files (never commit secrets)
+.env
+.env.*
+!.env.example
